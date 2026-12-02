@@ -1990,16 +1990,16 @@ I thought it would be one of those boring bookstores full of cookbooks, celebrit
 
 Our esteemed university recently fell [[https://chicagomaroon.com/54546/news/cnet-ids-disabled-following-cyberattack-on-computer-science-department/][victim]] to a cyberattack, which is as specific an explanation as I have recieved.
 The school has not been forthcoming in providing details about this event, which they responded to by locking the accounts of every current student who had ever taken a computer science course and taking down all of the CS department's clusters.
-Some of those clusters are still down and some of them are back up with their disks wiped—there goes the recent thesis work of half of the grad students!
+Some of those clusters are still down and some of them are back up with their disks—with lots of in-progress research—entirely wiped.
 I am lucky in that I have not been using the clusters for research but those who have been are majorly screwed.
 And again, we have no answers for why they had to lock everybody's accounts or why they didn't have any backups.
 I'm no expert, but that sounds like a failure in communication at the very least.
 
-Anyways, I haven't done a proper library in a bit (the @@html:{{< backlink "note6" "previous note" >}}@@ doesn't count), amd this one is going to be all the more interesting for it.
+Anyways, I haven't done a proper library in a bit (the @@html:{{< backlink "note13" "previous note" >}}@@ doesn't count), and this one is going to be all the more interesting for it.
 
 *** Music
 
-[[https://thequietus.com/culture/books/paperback-writers-why-do-rock-stars-make-terrible-novelists-essay/][Why Do Rock Stars Make Terrible Novelists?]]: I honestly had no idea that there's so many novels by rock artists out there.
+[[https://thequietus.com/culture/books/paperback-writers-why-do-rock-stars-make-terrible-novelists-essay/][Why Do Rock Stars Make Terrible Novelists?]]: I had no idea that there's so many novels by rock artists out there.
 I thought that this group of individuals was mostly confined to memoirs, which at least makes sense because you'd expect their lives to be interesting.
 But the skillsets involved in penning a good song and in writing any sort of literature are very different.
 Prof. Agnes Callard was happy to demonstrate this fact when she read a "Nobel Prize-winning poem" at a Night Owls event that her interlocutor dismissed as 
@@ -2016,7 +2016,7 @@ Take this one from /And The Ass Saw The Angel/:
 Night fell suddenly upon the little valley and the moon menaced the heavens like a terrible fang – a gilded scythe, flung into the hushed nocturnal pastures of the sky.
 #+end_quote
 Perhaps its provenance would be difficult to guess without context, but one you are told that /Nick Cave/ wrote this, the hallmarks of his songwriting become apparent.
-Nick Cave can convince us of his overbearing and overwrought metaphors through the conviction of his vocal delivery; and in any case subtlety is not as important in a song, where time is at a premium.
+Nick Cave can convince us of his overbearing and overwrought metaphors through the emotion of his vocal delivery; and in any case subtlety is not as important in a song, where time is at a premium.
 But a whole novel of lines like these is bound to be an unholy slog.
 I suspect that the average songwriter-novelist probably has very little idea of what to do with all of that extra space and fills it with the feeble echoes of their songwriting rather than the kind of development that makes a novel.
 Unfortunately, I am not curious enough to verify this for myself, but I will take volunteers. 
@@ -2026,10 +2026,10 @@ I felt so cool in that moment.
 Perhaps we were nothing like the [[https://en.wikipedia.org/wiki/Quality_Street_Gang][boys]] the song was /really/ inspired by but my friend and I were boys who had just gotten back in town and therefore the song was about us.
 In fact, there are a lot of boys who at any given moment have returned to a town; this is the phenomenon behind the song's popularity.
 Timothy Faust has clearly been one of those boys and became a boy for all boys by spreading the prodigal boys' gospel to the un-prodigal un-boys of the world.
-Like a prophet, he was punished for speaking a truth that nobody wanted to hear, and like a prophet, he continued upon the path carved for him without fear or consideration for these consequences.
+Like a prophet, he was punished for speaking a truth that nobody wanted to hear, and like a prophet, he continued upon the path carved for him (playing the song on repeat on a bar jukebox) without fear or consideration for these consequences.
 I wish I was like him.
 I used to play a bunch of weird music back when people would give me the aux (I distinctly remember playing the entirety of [[https://rateyourmusic.com/release/album/murmuure/murmuure/][Murmuüre]] on a long drive once to piss off my cousins) but now I am too cowardly to decide what to play in the car, even when asked.
-Maybe there is a balance but once should err on the side of angering people because music that demands attention does not adhere to @@html:{{< backlink "note6" "comfortable convention." >}}@@
+Maybe there is a balance but once should err on the side of angering people because music that demands attention does not adhere to @@html:{{< backlink "post12" "comfortable convention." >}}@@
 
 [[https://www.mylene.net/presse/presse1984/mylene-farmer_presse_boys-and-girls_256.jpg][Maman a tort]]: I had a minor Mylène Farmer phase a couple of years back and I find her to be a fascinating figure, a great example of how much there is to being a pop star beyond writing music.
 She's an incredible performer who had a really clear and distinct creative vision in her heyday, even as she constantly reinvented her image.
@@ -2038,7 +2038,7 @@ Before all of that, though, was her first single, "[[https://www.youtube.com/wat
 It's heavily implied that the love is
 @@html:{{< sidenote "sexual" >}}The music video features her in a translucent nightdress and opens with a picture of Freud, which is a little on the nose.{{< /sidenote >}}@@
 in nature but Farmer herself said at the time that "if people prefer to give this song a perverse sense, it is their problem."
-In gainsaying her obvious intent, she was perhaps giving herself plausible deniability, but honestly I think she did it because it was funny.
+In gainsaying her obvious intent, she perhaps meant to give herself plausible deniability, but I find it more likely that she did it because it was funny.
 
 [[https://www.nme.com/news/music/heartworms-releases-spiritual-new-single-the-window-listen-3977140][Heartworms Update]]: This new album is going to be Heartworms's best one yet, if the singles are any indication.
 Orme has been finding new ways of expressing herself, moving
@@ -2058,9 +2058,9 @@ Heartworms has found its groove.
 
 [[https://www.tampabay.com/archive/2004/03/21/the-spy-and-the-man-she-busted/][Mordechai Vanunu]]: In honor of Alice Huang, here is one of the craziest honeypotting stories out there.
 Vanunu, a whistleblower on the Israeli nuclear program, managed to escape to the UK to tell his story to the Sunday Times.
-Before the story was released, however, he left for Rome with "Cindy," an American tourist whom he had become very attracted to.
-"Cindy" turned out to by Cheryl Hanin, a Mossad agent, and once Vanunu reached Rome, he was drugged and extradited to Israel, to which he has been confined even after serving his eighteen-year sentence.
-Meanwhile, Hanin (now Bentov) moved to Florida to become a real estate agent.
+Before the story was released, however, he left for Rome with "Cindy," an American tourist whom he had become involved with.
+"Cindy" turned out to by Cheryl Hanin, a Mossad agent, and once Vanunu reached Rome, he was drugged and extradited to Israel—to which he has been confined even after serving his eighteen-year sentence.
+Meanwhile, Hanin (now Bentov) moved to Florida with her Mossad husband and became a real estate agent.
 
 [[https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html][Kyle]]: This reporter was wise enough to let Kyle do all of the talking and I will follow her example.
 
